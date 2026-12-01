@@ -4,7 +4,7 @@
    compatible with both local development and GitHub Pages.
    ========================================================================== */
 
-import { PROD_API_ORIGIN } from './config.js';
+import { PROD_API_ORIGIN, IS_LOCAL_DEV } from './config.js';
 
 const DATABASE_BASE_URL = new URL('../../database/', import.meta.url);
 const PROJECT_ROOT_URL = new URL('../../', import.meta.url);
@@ -21,21 +21,22 @@ let inflightPromise = null;
  * @returns {Promise<object>}
  */
 async function fetchJson(filename) {
-  if (PROD_API_ORIGIN) {
-    const workerUrl = `${PROD_API_ORIGIN.replace(/\/+$/, '')}/api/family/data/${encodeURIComponent(filename)}`;
-    const res = await fetch(workerUrl, {
-      credentials: 'include',
-      cache: 'no-store',
-      headers: { Accept: 'application/json' },
-    });
-    if (res.ok) {
-      const payload = await res.json();
-      return payload.data || payload;
+  if (!IS_LOCAL_DEV && PROD_API_ORIGIN) {
+    try {
+      const workerUrl = `${PROD_API_ORIGIN.replace(/\/+$/, '')}/api/family/data/${encodeURIComponent(filename)}`;
+      const res = await fetch(workerUrl, {
+        credentials: 'include',
+        cache: 'no-store',
+        headers: { Accept: 'application/json' },
+      });
+      if (res.ok) {
+        const payload = await res.json();
+        return payload.data || payload;
+      }
+      // If logged out (401/403) or API unavailable, fall back to public static JSON files
+    } catch {
+      // Fall back to static JSON files below
     }
-    if (res.status === 401 || res.status === 403) {
-      throw new Error('Authentication and administrator approval are required to view private family records.');
-    }
-    throw new Error(`Failed to load ${filename} from API (HTTP ${res.status})`);
   }
 
   const url = new URL(filename, DATABASE_BASE_URL);
