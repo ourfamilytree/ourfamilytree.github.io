@@ -12,8 +12,8 @@ database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
 
 # Non-sensitive configuration variables
 [vars]
-ALLOWED_ORIGIN = "https://joshuajoven001-crypto.github.io"
-GITHUB_DATA_OWNER = "joshuajoven001-crypto"
+ALLOWED_ORIGIN = "https://ourfamilytree.github.io"
+GITHUB_DATA_OWNER = "ourfamilytree"
 GITHUB_DATA_REPO = "family-tree-data"
 GITHUB_DATA_BRANCH = "main"
 SESSION_TTL_HOURS = "12"
