@@ -7,15 +7,16 @@
    - NEVER place passwords, API keys, or GitHub tokens in this file.
    ========================================================================== */
 
-export const PROD_API_ORIGIN = '';
+export const PROD_API_ORIGIN = 'https://family-tree-api.ourfamilytree.workers.dev';
 
 const isLocalHost =
   typeof window !== 'undefined' &&
   (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
 
-export const IS_LOCAL_DEV = isLocalHost && !PROD_API_ORIGIN;
-export const API_ORIGIN =
-  PROD_API_ORIGIN || (isLocalHost ? `http://${window.location.hostname}:8787` : '');
+export const IS_LOCAL_DEV = isLocalHost;
+export const API_ORIGIN = isLocalHost
+  ? `http://${window.location.hostname}:8787`
+  : PROD_API_ORIGIN;
 
 export function apiUrl(path) {
   const base = API_ORIGIN.replace(/\/+$/, '');

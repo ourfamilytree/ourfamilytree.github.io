@@ -8,13 +8,13 @@ compatibility_date = "2026-01-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "family-tree-auth"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "75bb8de3-8a8e-4ce3-9b26-4c17548bfa1f"
 
 # Non-sensitive configuration variables
 [vars]
 ALLOWED_ORIGIN = "https://ourfamilytree.github.io"
 GITHUB_DATA_OWNER = "ourfamilytree"
-GITHUB_DATA_REPO = "family-tree-data"
+GITHUB_DATA_REPO = "ourfamilytree.github.io"
 GITHUB_DATA_BRANCH = "main"
 SESSION_TTL_HOURS = "12"
 
