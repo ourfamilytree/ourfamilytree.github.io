@@ -1170,6 +1170,19 @@ body.is-modal-open {
 }
 
 @media (max-width: 768px) {
+  .auth-intro-text,
+  .role-info-list {
+    display: none;
+  }
+
+  .auth-section {
+    padding-block: var(--space-5) var(--space-8);
+  }
+
+  .auth-layout {
+    gap: var(--space-4);
+  }
+
   .member-banner {
     padding-block: var(--space-3);
   }

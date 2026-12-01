@@ -2,5 +2,6 @@
 graphify-out/
 backups/
 worker/.local-auth.sqlite
+worker/.wrangler/
 .DS_Store
 Thumbs.db
