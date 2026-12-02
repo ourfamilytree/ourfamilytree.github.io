@@ -106,6 +106,21 @@
       "motherId": null,
       "biography": "",
       "status": "Living"
+    },
+    {
+      "id": "mem-009",
+      "firstName": "Reana Jane",
+      "middleName": "Belarma",
+      "lastName": "Duot",
+      "nickname": "Yana",
+      "birthDate": "",
+      "deathDate": null,
+      "gender": "Female",
+      "profilePicture": "assets/images/avatar-placeholder.svg",
+      "fatherId": "mem-006",
+      "motherId": "mem-008",
+      "biography": "",
+      "status": "Living"
     }
   ]
 }
