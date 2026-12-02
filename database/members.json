@@ -181,6 +181,21 @@
       "motherId": "mem-011",
       "biography": "",
       "status": "Living"
+    },
+    {
+      "id": "mem-014",
+      "firstName": "Rica Jean",
+      "middleName": "Juanico",
+      "lastName": "Bejare",
+      "nickname": "Ikay",
+      "birthDate": "2002-07-30",
+      "deathDate": null,
+      "gender": "Female",
+      "profilePicture": "assets/images/avatar-placeholder.svg",
+      "fatherId": null,
+      "motherId": null,
+      "biography": "",
+      "status": "Living"
     }
   ]
 }
