@@ -136,6 +136,21 @@
       "motherId": "mem-008",
       "biography": "",
       "status": "Living"
+    },
+    {
+      "id": "mem-011",
+      "firstName": "Janefel",
+      "middleName": "Deñola",
+      "lastName": "Duot",
+      "nickname": "BB",
+      "birthDate": "",
+      "deathDate": null,
+      "gender": "Female",
+      "profilePicture": "assets/images/avatar-placeholder.svg",
+      "fatherId": null,
+      "motherId": null,
+      "biography": "",
+      "status": "Living"
     }
   ]
 }
