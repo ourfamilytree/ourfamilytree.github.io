@@ -155,6 +155,22 @@
       "motherId": null,
       "biography": "",
       "createdByUserId": "usr-900568f5d526af47"
+    },
+    {
+      "id": "mem-012",
+      "firstName": "JIM IVAN",
+      "middleName": "JOVEN",
+      "lastName": "BUENACOSA",
+      "nickname": "IVAN",
+      "birthDate": "2009-10-13",
+      "deathDate": null,
+      "gender": "Male",
+      "status": "Living",
+      "profilePicture": "assets/images/avatar-placeholder.svg",
+      "fatherId": null,
+      "motherId": null,
+      "biography": "",
+      "createdByUserId": "usr-900568f5d526af47"
     }
   ]
 }
