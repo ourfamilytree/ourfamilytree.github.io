@@ -23,6 +23,17 @@
       "status": "active",
       "location": "Barotac Nuevo",
       "notes": ""
+    },
+    {
+      "id": "rel-003",
+      "type": "marriage",
+      "partner1Id": "mem-011",
+      "partner2Id": "mem-005",
+      "startDate": "",
+      "endDate": null,
+      "status": "active",
+      "location": "",
+      "notes": ""
     }
   ]
 }
