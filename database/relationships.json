@@ -34,6 +34,17 @@
       "status": "active",
       "location": "",
       "notes": ""
+    },
+    {
+      "id": "rel-004",
+      "type": "partnership",
+      "partner1Id": "mem-001",
+      "partner2Id": "mem-014",
+      "startDate": "2018-08-01",
+      "endDate": null,
+      "status": "active",
+      "location": "",
+      "notes": ""
     }
   ]
 }
