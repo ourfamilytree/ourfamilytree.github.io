@@ -166,6 +166,21 @@
       "motherId": "mem-011",
       "biography": "",
       "status": "Living"
+    },
+    {
+      "id": "mem-013",
+      "firstName": "Jan Eauhann",
+      "middleName": "Deñola",
+      "lastName": "Duot",
+      "nickname": "Toto, Euhann",
+      "birthDate": "",
+      "deathDate": null,
+      "gender": "Male",
+      "profilePicture": "assets/images/avatar-placeholder.svg",
+      "fatherId": "mem-005",
+      "motherId": "mem-011",
+      "biography": "",
+      "status": "Living"
     }
   ]
 }
