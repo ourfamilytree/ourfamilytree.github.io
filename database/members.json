@@ -91,6 +91,21 @@
       "motherId": "mem-002",
       "biography": "Basketball Player",
       "status": "Living"
+    },
+    {
+      "id": "mem-008",
+      "firstName": "Rowena",
+      "middleName": "Belarma",
+      "lastName": "Duot",
+      "nickname": "Weng",
+      "birthDate": "",
+      "deathDate": null,
+      "gender": "Female",
+      "profilePicture": "assets/images/avatar-placeholder.svg",
+      "fatherId": null,
+      "motherId": null,
+      "biography": "",
+      "status": "Living"
     }
   ]
 }
