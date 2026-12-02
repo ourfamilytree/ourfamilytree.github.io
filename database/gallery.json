@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "categories": [
     "Reunions",
     "Milestones",
@@ -10,6 +10,18 @@
     "Reunions 2025"
   ],
   "photos": [
+    {
+      "id": "photo-008",
+      "title": "Family Reunion 2026",
+      "date": "2026-01-04",
+      "year": "2026",
+      "category": "Reunions",
+      "location": "Lombo, Pototan",
+      "caption": "",
+      "image": "assets/images/gallery/photo-008.jpg",
+      "memberIds": [],
+      "uploadedByUserId": "usr-900568f5d526af47"
+    },
     {
       "id": "photo-007",
       "title": "OJT",
