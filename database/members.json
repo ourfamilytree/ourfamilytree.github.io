@@ -151,6 +151,21 @@
       "motherId": null,
       "biography": "",
       "status": "Living"
+    },
+    {
+      "id": "mem-012",
+      "firstName": "Jen Felizz",
+      "middleName": "Deñola",
+      "lastName": "Duot",
+      "nickname": "Mochi",
+      "birthDate": "",
+      "deathDate": null,
+      "gender": "Female",
+      "profilePicture": "assets/images/avatar-placeholder.svg",
+      "fatherId": "mem-005",
+      "motherId": "mem-011",
+      "biography": "",
+      "status": "Living"
     }
   ]
 }
