@@ -91,6 +91,22 @@
       "motherId": "mem-002",
       "biography": "Basketball Player",
       "status": "Living"
+    },
+    {
+      "id": "mem-008",
+      "firstName": "MAE JEAN",
+      "middleName": "DONGOSA",
+      "lastName": "JOVEN",
+      "nickname": "JEAN",
+      "birthDate": "1973-05-19",
+      "deathDate": null,
+      "gender": "Female",
+      "status": "Living",
+      "profilePicture": "assets/images/avatar-placeholder.svg",
+      "fatherId": null,
+      "motherId": null,
+      "biography": "",
+      "createdByUserId": "usr-900568f5d526af47"
     }
   ]
 }
