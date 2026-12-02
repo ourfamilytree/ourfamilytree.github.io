@@ -121,6 +121,21 @@
       "motherId": "mem-008",
       "biography": "",
       "status": "Living"
+    },
+    {
+      "id": "mem-010",
+      "firstName": "Annayah Grace",
+      "middleName": "Belarma",
+      "lastName": "Duot",
+      "nickname": "Naya",
+      "birthDate": "",
+      "deathDate": null,
+      "gender": "Female",
+      "profilePicture": "assets/images/avatar-placeholder.svg",
+      "fatherId": "mem-006",
+      "motherId": "mem-008",
+      "biography": "",
+      "status": "Living"
     }
   ]
 }
