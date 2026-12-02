@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "relationships": [
     {
       "id": "rel-001",
@@ -11,6 +11,17 @@
       "endDate": null,
       "status": "active",
       "location": "",
+      "notes": ""
+    },
+    {
+      "id": "rel-002",
+      "type": "marriage",
+      "partner1Id": "mem-006",
+      "partner2Id": "mem-008",
+      "startDate": "",
+      "endDate": null,
+      "status": "active",
+      "location": "Barotac Nuevo",
       "notes": ""
     }
   ]
