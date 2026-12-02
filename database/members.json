@@ -107,22 +107,6 @@
       "motherId": null,
       "biography": "",
       "createdByUserId": "usr-900568f5d526af47"
-    },
-    {
-      "id": "mem-009",
-      "firstName": "JIMMY",
-      "middleName": "",
-      "lastName": "BUENACOSA",
-      "nickname": "BOBOY",
-      "birthDate": "",
-      "deathDate": null,
-      "gender": "Male",
-      "status": "Deceased",
-      "profilePicture": "assets/images/avatar-placeholder.svg",
-      "fatherId": null,
-      "motherId": null,
-      "biography": "",
-      "createdByUserId": "usr-900568f5d526af47"
     }
   ]
 }
